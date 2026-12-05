@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "humancompanions:item/knight_spawn_egg"
+  }
+}

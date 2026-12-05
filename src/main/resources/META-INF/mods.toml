@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="GNU General Public License v3.0"
+issueTrackerURL="https://github.com/justinwon777/HumanCompanions/issues"
+
+[[mods]]
+modId="humancompanions"
+version="${mod_version}"
+displayName="Human Companions"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/human-companions"
+authors="justinwon777"
+credits='''
+Skins: schwaechlich, LukyLucaz, ShudderShockBailiff, Tankrid, Chronomize, traxll, Soloveigo, RiserSkin, jojohebbeker, Mcc, CrumbleCupcake, neji101, Fieee, Gunshykiki, ShannonGood, sunborn, and deerrie
+Structures: Dr_Bond, Lemon-Fox, BrokenGamer, barrel_maker, Life of the Party, McKorova, Trickn_Nuggets, and Pufficles
+Ported to Minecraft 26.3 / Forge 66 from the 1.20.1 sources.
+'''
+description='''
+Human companions (knight, archer, axeguard, arbalist) that join you for food, fight, and carry gear.
+'''
+
+[[dependencies.humancompanions]]
+    modId="forge"
+    mandatory=true
+    versionRange="[66,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.humancompanions]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="BOTH"

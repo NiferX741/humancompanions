@@ -1,0 +1,7 @@
+{
+  "entity.humancompanions.knight": "Rycerz",
+  "entity.humancompanions.archer": "Łucznik",
+  "entity.humancompanions.arbalist": "Kusznik",
+  "entity.humancompanions.spikeman": "Pikinier",
+  "container.humancompanions.companion_inventory": "Ekwipunek Kompana"
+}

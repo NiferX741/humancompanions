@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "humancompanions:item/spikeman_spawn_egg"
+  }
+}
